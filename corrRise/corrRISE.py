@@ -262,8 +262,8 @@ if __name__ == "__main__":
     extractor = InceptionResnetV1(pretrained="vggface2", device=torch.device("cuda")).eval()
 
 
-    id_1 = "id0012"
-    id_2 = "id0011"
+    id_1 = "id0002"
+    id_2 = "id0041"
 
     face_1_path = get_random_face_path(id_1)
     face_2_path = get_random_face_path(id_2)
